@@ -1,3 +1,3 @@
 # commclassroomOP
 
-Kunal Kushwaha learing github amazing..
+Shraddha learning git & github from kunal kushwaha youtube video
